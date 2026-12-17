@@ -1,7 +1,16 @@
 import { useState } from 'react';
 import { ArrowUpRight, Check, Leaf } from 'lucide-react';
-import { DurationMinutes, MASSAGE_SERVICES, MassageService } from '../data/services';
+import { BRAND_NAME, DurationMinutes, MASSAGE_SERVICES, MassageService } from '../data/services';
 import { formatRupiah } from '../utils/booking';
+import fullBodyImg from '../assets/images/service_full_body_1797400170479.jpg';
+import reflexologyImg from '../assets/images/service_reflexology_1797400170977.jpg';
+import facialAcupressureImg from '../assets/images/service_facial_acupressure_1797400170898.jpg';
+
+const BUNDLED_SERVICE_IMAGES: Record<string, string> = {
+  'full-body-massage': fullBodyImg,
+  refleksi: reflexologyImg,
+  'full-body-totok-wajah': facialAcupressureImg,
+};
 
 interface ServicesSectionProps {
   selectedDuration: DurationMinutes;
@@ -82,6 +91,7 @@ export function ServicesSection({
           {visualServices.map((service) => {
             const isSelected = selectedServiceId === service.id;
             const imgFailed = failedImages[service.id];
+            const imgSrc = BUNDLED_SERVICE_IMAGES[service.id] ?? service.image;
 
             return (
               <article
@@ -93,9 +103,9 @@ export function ServicesSection({
                 }`}
               >
                 <div className="aspect-[4/3] w-full overflow-hidden bg-[#E5ECE8]">
-                  {service.image && !imgFailed ? (
+                  {imgSrc && !imgFailed ? (
                     <img
-                      src={service.image}
+                      src={imgSrc}
                       alt={service.imageAlt || service.name}
                       referrerPolicy="no-referrer"
                       onError={() =>
@@ -247,7 +257,7 @@ export function ServicesSection({
         <div className="mt-10 overflow-hidden rounded-2xl border border-[#DCE3DF] bg-[#F7F8F7]">
           <div className="flex flex-col justify-between gap-2 border-b border-[#E2E7E4] px-6 py-4 sm:flex-row sm:items-center">
             <h3 className="font-display text-lg font-semibold text-[#111C17]">
-              Ringkasan Daftar Tarif Lengkap Azhari Home Service Massage
+              Ringkasan Daftar Tarif Lengkap {BRAND_NAME}
             </h3>
             <p className="text-xs text-[#526259]">
               Berlaku seragam di seluruh kota layanan · Tanpa biaya tambahan
