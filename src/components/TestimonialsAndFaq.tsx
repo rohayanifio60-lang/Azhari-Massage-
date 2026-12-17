@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ChevronDown, Quote } from 'lucide-react';
-import { FAQ_ITEMS, TESTIMONIALS } from '../data/services';
+import { BRAND_NAME, FAQ_ITEMS, TESTIMONIALS } from '../data/services';
 
 export function TestimonialsAndFaq() {
   const [openFaqId, setOpenFaqId] = useState<string>(FAQ_ITEMS[0].id);
@@ -20,7 +20,7 @@ export function TestimonialsAndFaq() {
               Dipercaya Pelanggan di Berbagai Kota
             </h2>
             <p className="mt-3 text-base text-[#4B5B52]">
-              Cerita nyata pelanggan yang memesan terapis Azhari Home Service Massage ke rumah,
+              Cerita nyata pelanggan yang memesan terapis {BRAND_NAME} ke rumah,
               apartemen, dan hotel.
             </p>
           </div>
