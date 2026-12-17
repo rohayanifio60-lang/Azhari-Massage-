@@ -35,11 +35,12 @@ export interface FaqItem {
   answer: string;
 }
 
-export const BRAND_NAME = 'Azhari Home Service Massage';
-export const WHATSAPP_DISPLAY = '0888-9024-736';
-export const WHATSAPP_RAW = '08889024736';
+export const BRAND_NAME = 'King Massage Home Service';
+export const BOOKING_CODE_PREFIX = 'KMS';
+export const WHATSAPP_DISPLAY = '088297799597';
+export const WHATSAPP_RAW = '088297799597';
 export const OFFICE_ADDRESS =
-  'Jl. Kebon Sirih Barat I No.115, RT.7/RW.2, Kb. Sirih, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10340';
+  'Jl. K.H. Wahid Hasyim No.75-76, RT.1/RW.4, Gondangdia, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10350';
 export const OPERATING_HOURS = 'Buka 24 Jam / 7 Hari';
 
 export const MASSAGE_SERVICES: MassageService[] = [
@@ -170,7 +171,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     city: 'Jakarta Pusat',
     treatment: 'Full Body + Refleksi 120 Menit',
     quote:
-      'Setelah lembur hingga tengah malam, saya pesan lewat Azhari Home Service Massage pukul 23.30. Konfirmasi WhatsApp keluar kurang dari tiga menit dan terapis tiba tepat waktu dengan peralatan lengkap.',
+      `Setelah lembur hingga tengah malam, saya pesan lewat ${BRAND_NAME} pukul 23.30. Konfirmasi WhatsApp keluar kurang dari tiga menit dan terapis tiba tepat waktu dengan peralatan lengkap.`,
   },
   {
     id: 't2',
@@ -197,13 +198,13 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-1',
     question: 'Apakah tarif sudah termasuk biaya transportasi terapis?',
     answer:
-      'Ya. Seluruh tarif yang tertera di Azhari Home Service Massage sudah bersifat bersih (all-in), mencakup jasa terapi, perlengkapan pijat, minyak aromaterapi, alas, dan gratis biaya transportasi ke rumah, apartemen, hotel, atau kos di area jangkauan.',
+      `Ya. Seluruh tarif yang tertera di ${BRAND_NAME} sudah bersifat bersih (all-in), mencakup jasa terapi, perlengkapan pijat, minyak aromaterapi, alas, dan gratis biaya transportasi ke rumah, apartemen, hotel, atau kos di area jangkauan.`,
   },
   {
     id: 'faq-2',
     question: 'Bagaimana mekanisme konfirmasi instan WhatsApp bekerja?',
     answer:
-      'Begitu Anda mengisi form pemesanan dan menekan tombol konfirmasi, sistem Azhari Home Service Massage langsung menerbitkan kode booking unik beserta rincian tarif transparan dan menyiapkan pesan WhatsApp terstruktur ke nomor resmi 0888-9024-736 agar admin segera menugaskan terapis terdekat.',
+      `Begitu Anda mengisi form pemesanan dan menekan tombol konfirmasi, sistem ${BRAND_NAME} langsung menerbitkan kode booking unik beserta rincian tarif transparan dan menyiapkan pesan WhatsApp terstruktur ke nomor resmi ${WHATSAPP_DISPLAY} agar admin segera menugaskan terapis terdekat.`,
   },
   {
     id: 'faq-3',
@@ -215,12 +216,12 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-4',
     question: 'Apa saja yang perlu disiapkan pelanggan di lokasi?',
     answer:
-      'Anda cukup menyiapkan ruangan atau tempat berbaring yang nyaman seperti kasur, sofa, atau matras. Terapis Azhari Home Service Massage membawa sendiri minyak urut berkualitas, kain penutup bersih, serta perlengkapan pendukung sesuai paket pilihan.',
+      `Anda cukup menyiapkan ruangan atau tempat berbaring yang nyaman seperti kasur, sofa, atau matras. Terapis ${BRAND_NAME} membawa sendiri minyak urut berkualitas, kain penutup bersih, serta perlengkapan pendukung sesuai paket pilihan.`,
   },
   {
     id: 'faq-5',
-    question: 'Berapa jam operasional layanan Azhari Home Service Massage?',
+    question: `Berapa jam operasional layanan ${BRAND_NAME}?`,
     answer:
-      'Layanan kami buka penuh 24 jam sehari, 7 hari seminggu (24/7), termasuk akhir pekan dan hari libur nasional. Pemesanan terkonfirmasi instan melalui WhatsApp 0888-9024-736.',
+      `Layanan kami buka penuh 24 jam sehari, 7 hari seminggu (24/7), termasuk akhir pekan dan hari libur nasional. Pemesanan terkonfirmasi instan melalui WhatsApp ${WHATSAPP_DISPLAY}.`,
   },
 ];
