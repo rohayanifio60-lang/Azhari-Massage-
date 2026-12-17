@@ -1,3 +1,5 @@
+import { BRAND_NAME } from '../data/services';
+
 interface BrandLogoProps {
   variant?: 'dark' | 'light';
 }
@@ -50,7 +52,7 @@ export function BrandLogo({ variant = 'dark' }: BrandLogoProps) {
         />
       </svg>
       <span className={`font-display text-base font-semibold tracking-tight sm:text-lg lg:text-xl ${textColor}`}>
-        Azhari Home Service Massage
+        {BRAND_NAME}
       </span>
     </span>
   );
