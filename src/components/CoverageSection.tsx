@@ -1,5 +1,5 @@
 import { MapPin, ShieldCheck, Clock, Sparkles } from 'lucide-react';
-import { COVERAGE_REGIONS, OFFICE_ADDRESS, OPERATING_HOURS } from '../data/services';
+import { BRAND_NAME, COVERAGE_REGIONS, OFFICE_ADDRESS, OPERATING_HOURS } from '../data/services';
 
 interface CoverageSectionProps {
   selectedCity: string;
@@ -35,7 +35,7 @@ export function CoverageSection({ selectedCity, onSelectCity }: CoverageSectionP
           {/* Operational Standards */}
           <div className="lg:col-span-5">
             <p className="text-sm font-medium text-[#14533C]">
-              Standar Layanan Azhari Home Service Massage
+              Standar Layanan {BRAND_NAME}
             </p>
             <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight text-[#111C17] sm:text-4xl [text-wrap:balance]">
               Hadir di 20+ Kota Besar Indonesia
