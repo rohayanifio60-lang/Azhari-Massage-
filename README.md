@@ -1,8 +1,3 @@
-# Azhari Home Service Massage
-
-Website layanan pijat, refleksi, totok wajah, kerokan, dan bekam panggilan ke rumah, apartemen, maupun hotel dengan jam operasional **24 Jam / 7 Hari (24/7)** dan pemesanan terintegrasi langsung ke WhatsApp beserta tiket konfirmasi instan.
-
----
 # King Massage Home Service
 
 Website layanan pijat, refleksi, totok wajah, kerokan, dan bekam panggilan ke rumah, apartemen, maupun hotel dengan jam operasional **24 Jam / 7 Hari (24/7)** dan pemesanan terintegrasi langsung ke WhatsApp beserta tiket konfirmasi instan.
