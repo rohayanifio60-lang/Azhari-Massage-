@@ -1,4 +1,10 @@
-import { DurationMinutes, MASSAGE_SERVICES, WHATSAPP_RAW } from '../data/services';
+import {
+  BOOKING_CODE_PREFIX,
+  BRAND_NAME,
+  DurationMinutes,
+  MASSAGE_SERVICES,
+  WHATSAPP_RAW,
+} from '../data/services';
 
 export type TherapistGenderPreference = 'Wanita' | 'Pria' | 'Bebas (Tercepat)';
 export type LocationType = 'Rumah' | 'Apartemen' | 'Hotel' | 'Kos';
@@ -135,7 +141,7 @@ export function generateBookingCode(now: Date = new Date(), randomSeed?: number)
     typeof randomSeed === 'number'
       ? Math.abs(Math.floor(randomSeed)) % 10000
       : Math.floor(1000 + Math.random() * 9000);
-  return `AZH-${yy}${mm}${dd}-${String(rand).padStart(4, '0')}`;
+  return `${BOOKING_CODE_PREFIX}-${yy}${mm}${dd}-${String(rand).padStart(4, '0')}`;
 }
 
 export function buildWhatsappMessage(params: {
@@ -147,7 +153,7 @@ export function buildWhatsappMessage(params: {
 }): string {
   const { bookingCode, input, serviceName, unitPrice, totalPrice } = params;
   const lines = [
-    `*KONFIRMASI PEMESANAN INSTAN - AZHARI HOME SERVICE MASSAGE*`,
+    `*KONFIRMASI PEMESANAN INSTAN - ${BRAND_NAME.toUpperCase()}*`,
     `Kode Booking: ${bookingCode}`,
     ``,
     `*Data Pelanggan*`,
