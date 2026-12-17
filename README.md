@@ -3,13 +3,18 @@
 Website layanan pijat, refleksi, totok wajah, kerokan, dan bekam panggilan ke rumah, apartemen, maupun hotel dengan jam operasional **24 Jam / 7 Hari (24/7)** dan pemesanan terintegrasi langsung ke WhatsApp beserta tiket konfirmasi instan.
 
 ---
+# King Massage Home Service
+
+Website layanan pijat, refleksi, totok wajah, kerokan, dan bekam panggilan ke rumah, apartemen, maupun hotel dengan jam operasional **24 Jam / 7 Hari (24/7)** dan pemesanan terintegrasi langsung ke WhatsApp beserta tiket konfirmasi instan.
+
+---
 
 ## Informasi Layanan
 
-- **Nama Layanan:** Azhari Home Service Massage
-- **Alamat Pusat:** Jl. Kebon Sirih Barat I No.115, RT.7/RW.2, Kb. Sirih, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10340
+- **Nama Layanan:** King Massage Home Service
+- **Alamat Pusat:** Jl. K.H. Wahid Hasyim No.75-76, RT.1/RW.4, Gondangdia, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10350
 - **Jam Operasional:** Buka 24 Jam / 7 Hari (24/7)
-- **WhatsApp Resmi:** `0888-9024-736` (`https://wa.me/628889024736`)
+- **WhatsApp Resmi:** `088297799597` (`https://wa.me/6288297799597`)
 
 ---
 
@@ -23,7 +28,7 @@ Website layanan pijat, refleksi, totok wajah, kerokan, dan bekam panggilan ke ru
 - **Form Pemesanan Terintegrasi WhatsApp + Konfirmasi Instan:**
   - Pilihan jadwal lengkap **24 jam** (`00:00` – `23:00`).
   - Validasi nomor telepon Indonesia dan ringkasan tarif otomatis.
-  - Menerbitkan **Tiket Konfirmasi Instan** dengan kode booking unik (`AZH-YYMMDD-XXXX`), tombol salin pesan, serta tautan langsung menuju WhatsApp `0888-9024-736`.
+  - Menerbitkan **Tiket Konfirmasi Instan** dengan kode booking unik (`KMS-YYMMDD-XXXX`), tombol salin pesan, serta tautan langsung menuju WhatsApp `088297799597`.
 - **Tombol WhatsApp Mengambang:** Akses cepat konsultasi dan pemesanan di pojok kanan bawah layar.
 - **Testimoni, FAQ Interaktif & Tautan Partner:** Bagian testimoni pelanggan, akordeon FAQ, dan tautan aplikasi **GettLife App** di footer.
 
@@ -53,7 +58,7 @@ Website layanan pijat, refleksi, totok wajah, kerokan, dan bekam panggilan ke ru
     │   └── images/                  # Aset foto layanan & hero
     ├── components/
     │   ├── BookingSection.tsx       # Form booking & tiket konfirmasi instan
-    │   ├── BrandLogo.tsx            # Logo & identitas Azhari Home Service Massage
+    │   ├── BrandLogo.tsx            # Logo & identitas King Massage Home Service
     │   ├── CoverageSection.tsx      # Area jangkauan kota & alamat pusat
     │   ├── FloatingWhatsappButton.tsx # Tombol WhatsApp melayang kanan bawah
     │   ├── Footer.tsx               # Footer alamat, jam 24/7, kontak & backlink
@@ -87,7 +92,7 @@ Website layanan pijat, refleksi, totok wajah, kerokan, dan bekam panggilan ke ru
 
 2. **Install dependensi:**
    ```bash
-   npm install
+   npm install --legacy-peer-deps
    ```
 
 3. **Jalankan server pengembangan:**
@@ -110,6 +115,21 @@ Website layanan pijat, refleksi, totok wajah, kerokan, dan bekam panggilan ke ru
 
 ---
 
+## Cara Deploy ke GitHub Pages
+
+Proyek ini menggunakan React + Vite sehingga **harus melalui proses build (`npm run build`)** terlebih dahulu sebelum dapat tampil di GitHub Pages (jika hanya mengaktifkan Pages dari branch `main` tanpa build, browser akan menampilkan halaman kosong karena tidak bisa menjalankan `.tsx` secara langsung).
+
+Repositori ini sudah dilengkapi workflow otomatis `.github/workflows/deploy.yml`:
+
+1. Upload seluruh proyek (termasuk folder `.github/workflows/deploy.yml`) ke branch `main` di GitHub.
+2. Buka tab **Settings → Pages** di repositori GitHub Anda.
+3. Pada bagian **Build and deployment → Source**, pilih **GitHub Actions**.
+4. Setiap push ke branch `main`, GitHub akan otomatis menjalankan `npm run build` dan memublikasikan folder `dist/` ke URL GitHub Pages Anda.
+
+> **Catatan:** Anda juga bisa men-deploy langsung ke **Vercel**, **Netlify**, atau **Cloudflare Pages** dengan Build Command `npm run build` dan Output Directory `dist`.
+
+---
+
 ## Kustomisasi Data Layanan & Kontak
 
 Seluruh data utama bisnis dapat diubah langsung melalui berkas `src/data/services.ts`:
@@ -123,4 +143,4 @@ Seluruh data utama bisnis dapat diubah langsung melalui berkas `src/data/service
 
 ## Lisensi
 
-Seluruh hak cipta kode sumber dan konten dikelola untuk operasional **Azhari Home Service Massage**.
+Seluruh hak cipta kode sumber dan konten dikelola untuk operasional **King Massage Home Service**.
