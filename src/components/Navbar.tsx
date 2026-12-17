@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
+import { BRAND_NAME } from '../data/services';
 
 interface NavbarProps {
   onNavigateToBooking: () => void;
@@ -29,7 +30,7 @@ export function Navbar({ onNavigateToBooking }: NavbarProps) {
         <a
           href="#beranda"
           className="rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#14533C]"
-          aria-label="Azhari Home Service Massage Beranda"
+          aria-label={`${BRAND_NAME} Beranda`}
         >
           <BrandLogo />
         </a>
