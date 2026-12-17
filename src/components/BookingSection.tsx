@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import {
   ALL_CITIES,
+  BRAND_NAME,
   DurationMinutes,
   MASSAGE_SERVICES,
   WHATSAPP_DISPLAY,
@@ -114,7 +115,7 @@ export function BookingSection({
   };
 
   const directConsultationUrl = buildWhatsappUrl(
-    `Halo Azhari Home Service Massage, saya ingin konsultasi jadwal pijat untuk area ${formData.city || 'Indonesia'}.`
+    `Halo ${BRAND_NAME}, saya ingin konsultasi jadwal pijat untuk area ${formData.city || 'Indonesia'}.`
   );
 
   return (
