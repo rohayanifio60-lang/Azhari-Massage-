@@ -7,10 +7,10 @@ import { BookingSection } from './components/BookingSection';
 import { TestimonialsAndFaq } from './components/TestimonialsAndFaq';
 import { Footer } from './components/Footer';
 import { FloatingWhatsappButton } from './components/FloatingWhatsappButton';
-import { DurationMinutes, MASSAGE_SERVICES } from './data/services';
+import { BRAND_NAME, DurationMinutes, MASSAGE_SERVICES } from './data/services';
 import { BookingConfirmationRecord, BookingFormInput } from './utils/booking';
 
-const STORAGE_KEY = 'azhari_massage_last_confirmation';
+const STORAGE_KEY = 'king_massage_last_confirmation';
 
 function getTodayDateString(): string {
   const now = new Date();
@@ -59,6 +59,10 @@ export default function App() {
       // Ignore storage quota errors
     }
   }, [confirmation]);
+
+  useEffect(() => {
+    document.title = `${BRAND_NAME} — Layanan Pijat & Spa Panggilan 24/7`;
+  }, []);
 
   const scrollToBooking = () => {
     const el = document.getElementById('pesan');
