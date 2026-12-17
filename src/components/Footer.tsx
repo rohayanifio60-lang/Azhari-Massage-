@@ -1,11 +1,11 @@
 import { MessageCircle } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
-import { OFFICE_ADDRESS, OPERATING_HOURS, WHATSAPP_DISPLAY } from '../data/services';
+import { BRAND_NAME, OFFICE_ADDRESS, OPERATING_HOURS, WHATSAPP_DISPLAY } from '../data/services';
 import { buildWhatsappUrl } from '../utils/booking';
 
 export function Footer() {
   const waUrl = buildWhatsappUrl(
-    'Halo Azhari Home Service Massage, saya ingin memesan layanan pijat panggilan.'
+    `Halo ${BRAND_NAME}, saya ingin memesan layanan pijat panggilan.`
   );
 
   return (
@@ -74,7 +74,7 @@ export function Footer() {
         </div>
 
         <div className="mt-6 flex flex-col justify-between gap-4 border-b border-white/10 pb-6 text-xs text-[#8FA298] sm:flex-row sm:items-center">
-          <p>© 2026 Azhari Home Service Massage. Seluruh hak cipta dilindungi.</p>
+          <p>© 2026 {BRAND_NAME}. Seluruh hak cipta dilindungi.</p>
           <p>Tarif bersih termasuk jasa terapis dan gratis transportasi.</p>
         </div>
 
