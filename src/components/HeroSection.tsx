@@ -1,7 +1,8 @@
 import { ArrowRight, MessageCircle, Sparkles } from 'lucide-react';
 import { useState } from 'react';
-import { MASSAGE_SERVICES, WHATSAPP_DISPLAY } from '../data/services';
+import { BRAND_NAME, MASSAGE_SERVICES, WHATSAPP_DISPLAY } from '../data/services';
 import { buildWhatsappUrl, formatRupiah } from '../utils/booking';
+import heroMassageImg from '../assets/images/hero_home_massage_1797400169349.jpg';
 
 interface HeroSectionProps {
   onStartBooking: () => void;
@@ -37,7 +38,7 @@ export function HeroSection({ onStartBooking }: HeroSectionProps) {
   );
 
   const quickWaUrl = buildWhatsappUrl(
-    'Halo Azhari Home Service Massage, saya ingin menanyakan ketersediaan terapis hari ini.'
+    `Halo ${BRAND_NAME}, saya ingin menanyakan ketersediaan terapis hari ini.`
   );
 
   return (
@@ -58,7 +59,7 @@ export function HeroSection({ onStartBooking }: HeroSectionProps) {
             </h1>
 
             <p className="mt-5 max-w-[60ch] text-base leading-relaxed text-[#42524A] sm:text-lg">
-              Azhari Home Service Massage menghadirkan terapis berpengalaman dan bersertifikat
+              {BRAND_NAME} menghadirkan terapis berpengalaman dan bersertifikat
               dengan peralatan steril lengkap, melayani 24 jam sehari / 7 hari seminggu. Tarif
               transparan mulai {startingPrice}, gratis biaya transportasi, serta konfirmasi instan
               ke WhatsApp{' '}
@@ -95,8 +96,8 @@ export function HeroSection({ onStartBooking }: HeroSectionProps) {
             <div className="relative h-full min-h-[300px] overflow-hidden rounded-2xl border border-[#DCE3DF] bg-[#E8EEEA] sm:min-h-[380px]">
               {!heroImgError ? (
                 <img
-                  src="/src/assets/images/hero_home_massage_1797400169349.jpg"
-                  alt="Ruang perawatan pijat panggilan Azhari Home Service Massage yang bersih dan menenangkan dengan handuk gulung, minyak aromaterapi, dan batu pijat alami"
+                  src={heroMassageImg}
+                  alt={`Ruang perawatan pijat panggilan ${BRAND_NAME} yang bersih dan menenangkan dengan handuk gulung, minyak aromaterapi, dan batu pijat alami`}
                   referrerPolicy="no-referrer"
                   onError={() => setHeroImgError(true)}
                   className="h-full w-full object-cover lg:h-full"
@@ -105,7 +106,7 @@ export function HeroSection({ onStartBooking }: HeroSectionProps) {
                 <div className="flex h-full min-h-[340px] flex-col items-center justify-center bg-gradient-to-br from-[#E4ECE7] to-[#D2DFD7] p-8 text-center">
                   <Sparkles className="h-10 w-10 text-[#14533C]" aria-hidden="true" />
                   <p className="mt-3 font-display text-xl font-semibold text-[#111C17]">
-                    Azhari Home Service Massage
+                    {BRAND_NAME}
                   </p>
                   <p className="mt-1 text-sm text-[#42524A]">
                     Terapis profesional datang langsung membawa perlengkapan lengkap
